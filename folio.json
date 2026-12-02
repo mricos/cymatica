@@ -21,9 +21,9 @@
         "output": "engines/v99/browser/ (vite outDir not set in browser/vite.config.js; actual dist dir unverified, not built)"
       },
       "preview": {
-        "tsm": "local-prod",
+        "tsm": "cymatica-v99-local-prod",
         "command": "npm run preview --prefix ./browser -- --host --port $PORT",
-        "cite": "engines/v99/tsm/env.toml [local-prod], port 8010"
+        "cite": "engines/v99/tsm/env.toml [local-prod], port 8010; service name = [service].name + env (cymatica-v99-local-prod, as local-dev is cymatica-v99-local-dev.tsm); its .tsm is built per box (tsm build), not committed"
       },
       "setup": {
         "command": "npm run setup",

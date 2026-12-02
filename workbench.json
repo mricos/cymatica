@@ -1,0 +1,10 @@
+{
+  "note": "How you WORK ON cymatica (folio.json says what it IS). Verbs name folio.json recipes; nothing is copied. A recipe with a tsm service fills `tsm start <svc>`; one without is shown as a citation only. A click fills the prompt, never runs it. Plan: devops tetra/docs/plans/pbase-workbench-host.md P5 (RULED pbh-cymatica, go workbench.json, 2026-12-02).",
+  "regions": { "top": false },
+  "verbs": [
+    { "verb": "/dev", "recipe": "surfaces.web.dev" },
+    { "verb": "/preview", "recipe": "surfaces.web.preview" },
+    { "verb": "/build", "recipe": "surfaces.web.build" },
+    { "verb": "/setup", "recipe": "surfaces.web.setup" }
+  ]
+}
